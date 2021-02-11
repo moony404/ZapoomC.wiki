@@ -1,3 +1,4 @@
-### Bienvenue sur le wiki de ZapoomC !
+### Bienvenue sur le wiki de Zapoom !
 
-1• Pour commencer Bienvenue sur le wiki de ZapoomC !il faut que vous installez l'application suivante : 
+1- Pour commencer Bienvenue sur le wiki de Zapoom !
+2- 
